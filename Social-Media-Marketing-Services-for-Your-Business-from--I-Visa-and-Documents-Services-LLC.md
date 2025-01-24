@@ -6,6 +6,8 @@
 # **What Are Social Media Marketing Services?**
 
 Social media marketing services encompass a range of strategies and actions designed to promote your business on platforms like Facebook, Instagram, Twitter, LinkedIn, Pinterest, and TikTok. These services can include:
+![social media marketing](https://github.com/user-attachments/assets/3c153b7a-eb80-440b-bb24-c6794fc6d425)
+
 
 **Content Creation:** Developing engaging posts, images, videos, and stories tailored to your brand and audience.
 
