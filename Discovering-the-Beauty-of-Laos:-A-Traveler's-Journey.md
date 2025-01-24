@@ -57,7 +57,7 @@ The **Bolaven Plateau** in **southern Laos** is another highlight, known for its
 
 ## **Si Phan Don**
 
-The **Mekong River**, which flows through the **heart of the country**, is a lifeline for locals and a hub for activities. Travelers can take a leisurely **boat ride to explore** the **4,000 Islands**, or Si Phan Don, where life slows down even further. As you [[explore Laos places to visit](https://lao-evisa.com/top-attractions-in-laos-for-e-visa-holders/)], these islands offer a unique charm, with opportunities for **cycling**, **kayaking**, or simply enjoying the mesmerizing sunsets over the river. Whether you're seeking tranquility or adventure, exploring the laid-back **islands of Laos** is an experience not to be missed.
+The **Mekong River**, which flows through the **heart of the country**, is a lifeline for locals and a hub for activities. Travelers can take a leisurely **boat ride to explore** the **4,000 Islands**, or Si Phan Don, where life slows down even further. As you [explore Laos places to visit](https://lao-evisa.com/top-attractions-in-laos-for-e-visa-holders/), these islands offer a unique charm, with opportunities for **cycling**, **kayaking**, or simply enjoying the mesmerizing sunsets over the river. Whether you're seeking tranquility or adventure, exploring the laid-back **islands of Laos** is an experience not to be missed.
 ![Si Phan Don](https://github.com/user-attachments/assets/f6c0dcc4-8b97-4174-a2a7-c8673f40b752)
 
 ### **A Glimpse into Lao Culture**
